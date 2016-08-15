@@ -4,4 +4,4 @@
 
 **Geting Started on Windows**
 
-*[Installing XAMPP]
+*[Installing XAMPP](https://github.com/marekjarek/tutorial/instaling_xamp)*
